@@ -34,8 +34,6 @@ header{
   align-items: center;
 }
 
-
-
 .header-izq img{
   height: 100px;
   border-radius: 50px;
@@ -111,13 +109,6 @@ a {
 .funcional .unidad-titulo{
   color: black;
 }
-
-/*
-.funcional .unidad-titulo:hover{
-  color: orange;
-}
-*/
-
 
 footer{
   margin-top: auto;
