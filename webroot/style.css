@@ -91,16 +91,8 @@ a {
   padding: 6px 0;
   font-size: 1.8vw;
   font-weight: 700;
-}
-
-
-.grid-div{
- .unidad-div:nth-child(1) .unidad-titulo,
- .unidad-div:nth-child(2) .unidad-titulo,
- .unidad-div:nth-child(3) .unidad-titulo{
   border-bottom: 3px solid orange;
   margin-bottom: 10px;
-}
 }
 
 .ejercicio-nombre{
