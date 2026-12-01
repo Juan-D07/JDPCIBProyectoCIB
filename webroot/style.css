@@ -34,8 +34,6 @@ header{
   align-items: center;
 }
 
-
-
 .header-izq img{
   height: 100px;
   border-radius: 50px;
@@ -91,16 +89,8 @@ a {
   padding: 6px 0;
   font-size: 1.8vw;
   font-weight: 700;
-}
-
-
-.grid-div{
- .unidad-div:nth-child(1) .unidad-titulo,
- .unidad-div:nth-child(2) .unidad-titulo,
- .unidad-div:nth-child(3) .unidad-titulo{
   border-bottom: 3px solid orange;
   margin-bottom: 10px;
-}
 }
 
 .ejercicio-nombre{
@@ -119,13 +109,6 @@ a {
 .funcional .unidad-titulo{
   color: black;
 }
-
-/*
-.funcional .unidad-titulo:hover{
-  color: orange;
-}
-*/
-
 
 footer{
   margin-top: auto;

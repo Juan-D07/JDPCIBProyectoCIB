@@ -30,14 +30,15 @@
         </div>
         <div class="unidad-div">
           <div class="unidad-titulo">SERVIDOR WEB SEGURO</div>
-          <span><a class="ejercicio-nombre" href="https://github.com/Juan-D07/JDPDAWProyectoDAW/blob/main/docs/Documentacion-JDP-USED.md" target="_blank"> USED - Servidor Web</a></span>
+          <span><a class="ejercicio-nombre" href="https://github.com/Juan-D07/JDPDAWProyectoDAW/blob/main/docs/Documentacion-JDP-USED.md" target="_blank"> JDP - USED</a></span>
         </div>
         <div class="unidad-div">
             <div class="unidad-titulo">APLICACIÓN WEB SEGURA</div>
             <span><a class="ejercicio-nombre" href="../JDPDWESLoginLogoffTema5/indexLoginLogoffTema5.php" target="_blank"> Login Logoff - Tema 5</a></span>
         </div>
         <div class="unidad-div">
-          <div class="unidad-titulo">INFRAESTRUCTURA WEB SEGURA</div>
+          <div class="unidad-titulo">INFRAESTRUCTURA WEB SEGURA </div>
+          <span><a class="ejercicio-nombre" href="https://github.com/Juan-D07/JDPDAWProyectoDAW/blob/main/docs/Documentacion-JDP-USEE.md" target="_blank"> JDP - USEE </a></span>
         </div>
       </div>
   </main>
