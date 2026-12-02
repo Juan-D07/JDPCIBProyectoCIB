@@ -6,5 +6,5 @@ DirectoryIndex indexProyectoCIB.php
 Options -Indexes
 
 # Control de errores con las paginas de este proyecto (carpeta error/)
-ErrorDocument 404 /JDPCIBProyectoCIB/error/404.html
-ErrorDocument 403 /JDPCIBProyectoCIB/error/403.html
+ErrorDocument 404 /error/404.html
+ErrorDocument 403 /error/403.html
